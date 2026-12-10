@@ -1,0 +1,30 @@
+{
+  "kelompok": 9,
+  "anggota": [
+    [
+      "Scholastika Andriani Seran",
+      "2501554110"
+    ],
+    [
+      "Nasywa Callula Azzah Darmawan",
+      "2501554235"
+    ],
+    [
+      "Taqrifan Wicaksono",
+      "2501554165"
+    ]
+  ],
+  "konfig": {
+    "seed": 9510,
+    "n_entri": 17483,
+    "ukuran_batch": 733,
+    "algoritma_ttd": "rsa-pss",
+    "n_ukur_verifikasi": [
+      1000,
+      10000
+    ],
+    "mode_uji_cepat": false
+  },
+  "konfig_id": "39350735",
+  "algoritma_ttd": "rsa-pss"
+}
