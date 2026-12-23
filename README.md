@@ -118,7 +118,7 @@ Waktu absolut bergantung pada beban mesin dan bisa berubah sekitar dua kali anta
 
 ## Batasan
 
-- Kunci HMAC diturunkan dari `seed` yang tertulis di notebook. Ini memudahkan reproduksi, tetapi **tidak layak untuk produksi** — kunci harus dibangkitkan acak dan disimpan di luar kode.
+- Kunci HMAC diturunkan dari `seed` yang tertulis di notebook. Ini memudahkan reproduksi, tetapi **tidak layak untuk produksi**, kunci harus dibangkitkan acak dan disimpan di luar kode.
 - Private key hanya hidup di memori selama notebook berjalan. Tidak ada mekanisme rotasi, pencabutan, maupun penyimpanan aman.
 - Verifikasi penuh bersifat O(n) dan memeriksa ulang seluruh log; untuk log yang sangat besar perlu strategi inkremental.
 - Data uji seluruhnya sintetis, dibangkitkan dengan `random.Random(seed)`.
